@@ -1,5 +1,5 @@
 /* Bump this version and the HTML asset URLs together for each release. */
-const VERSION = '2.0.0';
+const VERSION = '2.0.1';
 const CACHE = `gvvo-v${VERSION}`;
 const ASSETS = ['./', './index.html', `./styles.css?v=${VERSION}`, `./data.js?v=${VERSION}`, `./app.js?v=${VERSION}`, './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-512-maskable.png', './apple-touch-icon.png'];
 self.addEventListener('install', event => {
