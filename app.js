@@ -1,7 +1,7 @@
-/* Gustavsfors VVO 2.0.0. No external services or tracking. */
+/* Gustavsfors VVO 2.0.1. No external services or tracking. */
 (() => {
   'use strict';
-  const VERSION = '2.0.0';
+  const VERSION = '2.0.1';
   const $ = s => document.querySelector(s);
   const escapeHTML = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const paths = {
